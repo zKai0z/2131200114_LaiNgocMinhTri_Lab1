@@ -1,8 +1,8 @@
 import React from "react";
 import { View, Text, StyleSheet, ScrollView, Button, Alert } from "react-native";
-import data from "./Data";
-import Square from "./Square";
-import styles from "./style";
+import data from "./Q4ReactNative/Data";
+import Square from "./Q4ReactNative/Square";
+import styles from "./Q4ReactNative/style";
 
 const App = () => {
   return (
